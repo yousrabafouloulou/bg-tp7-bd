@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Formulaire de suppression d'une personne (Exo 16) -->
+    <div class="form-box">
+        <h2>Supprimer une personne</h2>
+        <form action="/deletePerson" method="POST">
+            <div class="form-group">
+                <label for="form_id">id:</label>
+                <input type="number" name="valId" id="form_id" required>
+            </div>
+            <div class="actions">
+                <a href="/" class="btn btn-cancel">Annuler</a>
+                <button type="submit" class="btn btn-delete">Supprimer</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

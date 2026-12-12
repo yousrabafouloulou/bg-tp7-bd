@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Personnes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Conteneur principal de la mini-application (Exo 16) -->
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>N°</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in data %}
+                <tr>
+                    <td class="center">{{ row[0] }}</td>
+                    <td>{{ row[1] }}</td>
+                    <td>{{ row[2] }}</td>
+                    <td class="center">{{ row[3] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <!-- Résumé : nombre de lignes et total des points -->
+        <div class="summary">
+            <span>{{ nb_lignes }} ligne(s)</span>
+            <span>Total point(s)= {{ total_points }}</span>
+        </div>
+
+        <!-- Boutons de navigation vers les différentes fonctionnalités -->
+        <div class="actions">
+            <a href="/dataJson" class="btn btn-console">Console Tableau</a>
+            <a href="/formDelete" class="btn btn-delete">Supprimer</a>
+            <a href="/formUpdate" class="btn btn-update">Modifier</a>
+            <a href="/formAdd" class="btn btn-add">Ajouter</a>
+        </div>
+    </div>
+</body>
+</html>
