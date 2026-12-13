@@ -1,21 +1,14 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Ajouter une personne</title>
+    <title>Ajouter</title>
 </head>
 <body>
-    <!-- Formulaire d'insertion d'une personne (voir Exo 12) -->
+    <!-- formulaire pour ajouter une personne -->
     <form action="/addPerson" method="POST">
-        <label for="form_nom">Nom:</label>
-        <input type="text" name="valNom" id="form_nom" required><br><br>
-
-        <label for="form_prenom">Prénom:</label>
-        <input type="text" name="valPrenom" id="form_prenom" required><br><br>
-
-        <label for="form_points">Points:</label>
-        <input type="number" step="any" name="valPoints" id="form_points" required><br><br>
-
+        Nom: <input type="text" name="valNom" id="form_nom"><br><br>
+        Prénom: <input type="text" name="valPrenom" id="form_prenom"><br><br>
+        Points: <input type="text" name="valPoints" id="form_points"><br><br>
         <input type="submit" value="Insérer">
     </form>
 </body>
