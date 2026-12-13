@@ -1,26 +1,25 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
     <meta charset="UTF-8">
-    <title>Ajouter une personne</title>
+    <title>Ajouter</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <!-- Formulaire d'ajout d'une personne (Exo 16) -->
     <div class="form-box">
         <h2>Ajouter une personne</h2>
         <form action="/addPerson" method="POST">
             <div class="form-group">
                 <label for="form_nom">Nom:</label>
-                <input type="text" name="valNom" id="form_nom" required>
+                <input type="text" name="valNom" id="form_nom">
             </div>
             <div class="form-group">
                 <label for="form_prenom">Prénom:</label>
-                <input type="text" name="valPrenom" id="form_prenom" required>
+                <input type="text" name="valPrenom" id="form_prenom">
             </div>
             <div class="form-group">
                 <label for="form_points">Points:</label>
-                <input type="number" step="any" name="valPoints" id="form_points" required>
+                <input type="text" name="valPoints" id="form_points">
             </div>
             <div class="actions">
                 <a href="/" class="btn btn-cancel">Annuler</a>
