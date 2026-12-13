@@ -1,4 +1,4 @@
-/* Style général de la mini-application (Exo 16) */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
@@ -13,7 +13,6 @@ body {
     background-color: #ffffff;
 }
 
-/* Style du tableau */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -37,7 +36,6 @@ td.center {
     text-align: center;
 }
 
-/* Ligne de résumé */
 .summary {
     display: flex;
     justify-content: space-between;
@@ -47,7 +45,6 @@ td.center {
     margin-bottom: 15px;
 }
 
-/* Barre de boutons */
 .actions {
     display: flex;
     justify-content: flex-end;
@@ -85,7 +82,7 @@ td.center {
     background-color: #777777;
 }
 
-/* Style des formulaires */
+
 .form-box {
     border: 1px solid #d0d0d0;
     padding: 20px;
