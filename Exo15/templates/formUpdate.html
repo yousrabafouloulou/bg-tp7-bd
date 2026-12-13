@@ -1,24 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Mettre à jour une personne</title>
+    <title>Modifier</title>
 </head>
 <body>
-    <!-- Formulaire de mise à jour d'une personne (voir Exo 13) -->
+    <!-- formulaire pour modifier une personne -->
     <form action="/updatePerson" method="POST">
-        <label for="form_id">id:</label>
-        <input type="number" name="valId" id="form_id" required><br><br>
-
-        <label for="form_nom">Nom:</label>
-        <input type="text" name="valNom" id="form_nom" required><br><br>
-
-        <label for="form_prenom">Prénom:</label>
-        <input type="text" name="valPrenom" id="form_prenom" required><br><br>
-
-        <label for="form_points">Points:</label>
-        <input type="number" step="any" name="valPoints" id="form_points" required><br><br>
-
+        id: <input type="text" name="valId" id="form_id"><br><br>
+        Nom: <input type="text" name="valNom" id="form_nom"><br><br>
+        Prénom: <input type="text" name="valPrenom" id="form_prenom"><br><br>
+        Points: <input type="text" name="valPoints" id="form_points"><br><br>
         <input type="submit" value="Edit">
     </form>
 </body>
